@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f6f7">
+<title>Учебная практика — документы</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script defer src="data.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+<header class="topbar"><div class="top-inner">
+<a class="brand" href="./"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 5h6l2 3h8v12H4z"/><path d="M8 13h8m-8 3h5"/></svg><span>Практика<span class="brand-secondary">Документы группы</span></span></a>
+<nav aria-label="Разделы"><a href="#reports" class="nav-main">Отчёты</a><a href="#guides">Методички</a></nav>
+</div></header>
+<main>
+<section class="intro" id="reports">
+<div><p class="eyebrow">4 КУРС / УЧЕБНАЯ ПРАКТИКА</p><h1>Отчёты студентов</h1><p class="description">Найди себя в списке и скачай нужный документ. Word для редактирования, PDF для просмотра и печати.</p></div>
+<div class="total"><strong id="total">7</strong><span>комплектов<br>документов</span></div>
+</section>
+<div class="toolbar">
+<label class="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></svg><input id="search" type="search" autocomplete="off" placeholder="Поиск по фамилии, имени или теме" aria-label="Поиск студента"><kbd>/</kbd></label><span id="results" role="status" aria-live="polite"></span>
+</div>
+<section class="catalog" id="catalog" aria-label="Документы студентов"></section>
+<div id="empty" class="empty" hidden><h3>Ничего не найдено</h3><p>Попробуй другую фамилию или часть названия проекта.</p><button id="reset">Сбросить поиск</button></div>
+<section id="guides" class="guides"><div class="section-title"><h2>Методические материалы</h2><p>Требования к содержанию и оформлению работы.</p></div><div id="materials" class="material-list"></div></section>
+</main>
+<footer><span>Учебная практика · 4 курс</span><a href="#reports">К началу страницы <span aria-hidden="true">↑</span></a></footer>
+</body></html>
