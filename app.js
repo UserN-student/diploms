@@ -11,9 +11,13 @@ function download(file, title, type, name) {
   anchor.className = 'download ' + type;
   anchor.href = file.url.split('/').map(encodeURIComponent).join('/');
   anchor.download = '';
+  if (file.updated) anchor.title = 'Файл обновлён ' + formatUpdated(file.updated);
   anchor.setAttribute('aria-label', 'Скачать ' + title + ' — ' + name);
   anchor.innerHTML = (type === 'bundle' ? icons.archive : icons.document) + '<span>' + title + '<small>' + size(file.bytes) + '</small></span>';
   return anchor;
+}
+function formatUpdated(value) {
+  return new Intl.DateTimeFormat('ru-RU', {dateStyle:'medium',timeStyle:'short',timeZone:'Europe/Moscow'}).format(new Date(value));
 }
 function render(query='') {
   const terms = normalized(query.trim()).split(/\s+/).filter(Boolean);
@@ -34,7 +38,14 @@ function render(query='') {
     name.textContent = student.name;
     const topic = document.createElement('p');
     topic.textContent = student.topic;
-    content.append(name, topic);
+    const updated = document.createElement('div');
+    updated.className = 'updated';
+    updated.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>Обновлено: </span>';
+    const time = document.createElement('time');
+    time.dateTime = student.updated;
+    time.textContent = formatUpdated(student.updated);
+    updated.append(time);
+    content.append(name, topic, updated);
     identity.append(monogram, content);
     const actions = document.createElement('div');
     actions.className = 'downloads';
@@ -64,3 +75,4 @@ for (const material of catalog.materials) {
   document.getElementById('materials').append(card);
 }
 render();
+

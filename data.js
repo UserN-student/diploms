@@ -7,17 +7,20 @@ window.catalog = {
       "files": {
         "pdf": {
           "url": "files/vorotnikov/Воротников Макар Владимирович.pdf",
-          "bytes": 410749
+          "bytes": 410749,
+          "updated": "2026-12-21T23:43+03:00"
         },
         "docx": {
           "url": "files/vorotnikov/Воротников Макар Владимирович.docx",
-          "bytes": 312654
+          "bytes": 312654,
+          "updated": "2026-12-21T23:43+03:00"
         },
         "zip": {
           "url": "files/vorotnikov/Воротников Макар Владимирович.zip",
           "bytes": 680907
         }
-      }
+      },
+      "updated": "2026-12-21T23:43+03:00"
     },
     {
       "id": "kleymenov",
@@ -26,17 +29,20 @@ window.catalog = {
       "files": {
         "pdf": {
           "url": "files/kleymenov/Клеймёнов Александр Вячеславович.pdf",
-          "bytes": 441266
+          "bytes": 441266,
+          "updated": "2026-12-21T23:43+03:00"
         },
         "docx": {
           "url": "files/kleymenov/Клеймёнов Александр Вячеславович.docx",
-          "bytes": 352087
+          "bytes": 352087,
+          "updated": "2026-12-21T23:43+03:00"
         },
         "zip": {
           "url": "files/kleymenov/Клеймёнов Александр Вячеславович.zip",
           "bytes": 748599
         }
-      }
+      },
+      "updated": "2026-12-21T23:43+03:00"
     },
     {
       "id": "klimov",
@@ -45,17 +51,20 @@ window.catalog = {
       "files": {
         "pdf": {
           "url": "files/klimov/Климов Илья Владимирович.pdf",
-          "bytes": 418012
+          "bytes": 418012,
+          "updated": "2026-12-21T23:43+03:00"
         },
         "docx": {
           "url": "files/klimov/Климов Илья Владимирович.docx",
-          "bytes": 321936
+          "bytes": 321936,
+          "updated": "2026-12-21T23:43+03:00"
         },
         "zip": {
           "url": "files/klimov/Климов Илья Владимирович.zip",
           "bytes": 697340
         }
-      }
+      },
+      "updated": "2026-12-21T23:43+03:00"
     },
     {
       "id": "leventsov",
@@ -64,17 +73,20 @@ window.catalog = {
       "files": {
         "pdf": {
           "url": "files/leventsov/Левенцов Никита Сергеевич.pdf",
-          "bytes": 468774
+          "bytes": 468774,
+          "updated": "2026-12-21T23:43+03:00"
         },
         "docx": {
           "url": "files/leventsov/Левенцов Никита Сергеевич.docx",
-          "bytes": 380288
+          "bytes": 380288,
+          "updated": "2026-12-21T23:43+03:00"
         },
         "zip": {
           "url": "files/leventsov/Левенцов Никита Сергеевич.zip",
           "bytes": 805124
         }
-      }
+      },
+      "updated": "2026-12-21T23:43+03:00"
     },
     {
       "id": "nefedov",
@@ -83,17 +95,20 @@ window.catalog = {
       "files": {
         "pdf": {
           "url": "files/nefedov/Нефедов Иван Сергеевич.pdf",
-          "bytes": 451831
+          "bytes": 451831,
+          "updated": "2026-12-21T23:43+03:00"
         },
         "docx": {
           "url": "files/nefedov/Нефедов Иван Сергеевич.docx",
-          "bytes": 359937
+          "bytes": 359937,
+          "updated": "2026-12-21T23:43+03:00"
         },
         "zip": {
           "url": "files/nefedov/Нефедов Иван Сергеевич.zip",
           "bytes": 763227
         }
-      }
+      },
+      "updated": "2026-12-21T23:43+03:00"
     },
     {
       "id": "podugolnikov",
@@ -102,17 +117,20 @@ window.catalog = {
       "files": {
         "pdf": {
           "url": "files/podugolnikov/Подугольников Антон Сергеевич.pdf",
-          "bytes": 463798
+          "bytes": 463798,
+          "updated": "2026-12-21T23:43+03:00"
         },
         "docx": {
           "url": "files/podugolnikov/Подугольников Антон Сергеевич.docx",
-          "bytes": 381726
+          "bytes": 381726,
+          "updated": "2026-12-21T23:43+03:00"
         },
         "zip": {
           "url": "files/podugolnikov/Подугольников Антон Сергеевич.zip",
           "bytes": 798265
         }
-      }
+      },
+      "updated": "2026-12-21T23:43+03:00"
     },
     {
       "id": "popov",
@@ -121,17 +139,20 @@ window.catalog = {
       "files": {
         "pdf": {
           "url": "files/popov/Попов Андрей Сергеевич.pdf",
-          "bytes": 433077
+          "bytes": 433077,
+          "updated": "2026-12-21T23:43+03:00"
         },
         "docx": {
           "url": "files/popov/Попов Андрей Сергеевич.docx",
-          "bytes": 345251
+          "bytes": 345251,
+          "updated": "2026-12-21T23:43+03:00"
         },
         "zip": {
           "url": "files/popov/Попов Андрей Сергеевич.zip",
           "bytes": 736896
         }
-      }
+      },
+      "updated": "2026-12-21T23:43+03:00"
     }
   ],
   "materials": [
