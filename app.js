@@ -1,4 +1,9 @@
 const catalog = window.catalog;
+const practice = window.practice.map(item => ({
+  ...item, name: catalog.students.find(student => student.id === item.id).name,
+  topic: item.project + ' · ' + item.topic
+}));
+let students = catalog.students;
 const icons = {
  document: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h8l5 5v13H6zM14 3v6h5M9 13h7m-7 4h7"/></svg>',
  archive: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16v16H4zM10 4v3h3V4m-3 6h3m-3 3h3m-3 3h3"/><path d="M17 16v5m-2-2 2 2 2-2"/></svg>',
@@ -21,7 +26,7 @@ function formatUpdated(value) {
 }
 function render(query='') {
   const terms = normalized(query.trim()).split(/\s+/).filter(Boolean);
-  const items = catalog.students.filter(s => terms.every(t => normalized(s.name + ' ' + s.topic).includes(t)));
+  const items = students.filter(s => terms.every(t => normalized(s.name + ' ' + s.topic).includes(t)));
   const list = document.getElementById('catalog');
   list.replaceChildren();
   for (const student of items) {
@@ -55,13 +60,13 @@ function render(query='') {
   }
   list.hidden = items.length === 0;
   document.getElementById('empty').hidden = items.length !== 0;
-  document.getElementById('results').textContent = 'Показано ' + items.length + ' из ' + catalog.students.length;
+  document.getElementById('results').textContent = 'Показано ' + items.length + ' из ' + students.length;
 }
 const search = document.getElementById('search');
 search.addEventListener('input', () => render(search.value));
 document.getElementById('reset').addEventListener('click', () => {search.value = '';render();search.focus();});
 document.addEventListener('keydown', event => {if (event.key === '/' && !event.ctrlKey && !event.metaKey && !/INPUT|TEXTAREA/.test(document.activeElement.tagName)) {event.preventDefault();search.focus();}});
-document.getElementById('total').textContent = catalog.students.length;
+
 for (const material of catalog.materials) {
   const card = document.createElement('article');
   card.className = 'material';
@@ -74,5 +79,32 @@ for (const material of catalog.materials) {
   card.append(heading, download(material, material.format === 'pdf' ? 'PDF' : 'Word', material.format, material.title));
   document.getElementById('materials').append(card);
 }
-render();
 
+const description = document.querySelector('.description');
+const original = description.textContent;
+function selectSection() {
+  const active = location.hash === '#practice' || (location.hash === '#reports' && students === practice);
+  const next = active ? practice : catalog.students;
+  if (students !== next) search.value = '';
+  students = next;
+  const hash = active ? '#practice' : '#diplomas';
+  for (const link of document.querySelectorAll('.switch a')) {
+    if (link.hash === hash) link.setAttribute('aria-current', 'page');
+    else link.removeAttribute('aria-current');
+  }
+  document.querySelector('.nav-main').href = hash;
+  document.querySelector('footer a').href = hash;
+  document.querySelector('.eyebrow').textContent = active ? '4 КУРС / 21–27 ДЕКАБРЯ 2026' : '4 КУРС / УЧЕБНАЯ ПРАКТИКА';
+  document.querySelector('h1').textContent = active ? 'Производственная практика' : 'Отчёты студентов';
+  description.textContent = active ? 'ООО «МедСофт» · В каждом комплекте отчёт, дневник, аттестационный лист и отзыв.' : original;
+  document.querySelector('footer span').textContent = active ? 'Производственная практика · 4 курс' : 'Учебная практика · 4 курс';
+  document.getElementById('total').textContent = students.length;
+  document.getElementById('guides').hidden = active;
+  document.querySelector('nav a[href="#guides"]').hidden = active;
+  render(search.value);
+  if (location.hash === '#guides') document.getElementById('guides').scrollIntoView();
+  else if (location.hash) window.scrollTo(0,0);
+}
+window.addEventListener('hashchange', selectSection);
+document.querySelector('footer a').addEventListener('click', () => window.scrollTo(0,0));
+selectSection();

@@ -4,19 +4,24 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#111719">
-<title>Учебная практика — документы</title>
+<title>Дипломы и производственная практика</title>
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
 <script defer src="data.js"></script>
+<script defer src="practice.js"></script>
 <script defer src="app.js"></script>
 </head>
 <body>
 <header class="topbar"><div class="top-inner">
 <a class="brand" href="./"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 5h6l2 3h8v12H4z"/><path d="M8 13h8m-8 3h5"/></svg><span>Практика<span class="brand-secondary">Документы группы</span></span></a>
-<nav aria-label="Разделы"><a href="#reports" class="nav-main">Отчёты</a><a href="#guides">Методички</a></nav>
+<nav aria-label="Разделы"><a href="#diplomas" class="nav-main">Отчёты</a><a href="#guides">Методички</a></nav>
 </div></header>
-<main>
-<section class="intro" id="reports">
+<main id="reports">
+<div class="switch" role="group" aria-label="Выбор комплекта">
+<a href="#diplomas">Дипломы</a>
+<a href="#practice">Производственная практика</a>
+</div>
+<section class="intro">
 <div><p class="eyebrow">4 КУРС / УЧЕБНАЯ ПРАКТИКА</p><h1>Отчёты студентов</h1><p class="description">Найди себя в списке и скачай нужный документ. Word для редактирования, PDF для просмотра и печати.</p></div>
 <div class="total"><strong id="total">7</strong><span>комплектов<br> документов</span></div>
 </section>
