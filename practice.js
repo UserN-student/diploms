@@ -15,6 +15,10 @@ window.practice = [
       "zip": {
         "url": "files/practice/kleymenov/Клеймёнов Александр.zip",
         "bytes": 1718365
+      },
+      "pptx": {
+        "url": "files/practice/kleymenov/Клеймёнов А. В.pptx",
+        "bytes": 670775
       }
     },
     "updated": "2026-12-23T16:58+03:00"
@@ -35,6 +39,10 @@ window.practice = [
       "zip": {
         "url": "files/practice/klimov/Климов Илья.zip",
         "bytes": 1689084
+      },
+      "pptx": {
+        "url": "files/practice/klimov/Климов И. В.pptx",
+        "bytes": 792536
       }
     },
     "updated": "2026-12-23T16:58+03:00"
@@ -55,6 +63,10 @@ window.practice = [
       "zip": {
         "url": "files/practice/leventsov/Левенцов Никита.zip",
         "bytes": 2394633
+      },
+      "pptx": {
+        "url": "files/practice/leventsov/Левенцов Н. С.pptx",
+        "bytes": 775003
       }
     },
     "updated": "2026-12-23T16:58+03:00"
@@ -75,6 +87,10 @@ window.practice = [
       "zip": {
         "url": "files/practice/nefedov/Нефедов Иван.zip",
         "bytes": 1904890
+      },
+      "pptx": {
+        "url": "files/practice/nefedov/Нефедов И. С.pptx",
+        "bytes": 760613
       }
     },
     "updated": "2026-12-23T16:58+03:00"
@@ -95,6 +111,10 @@ window.practice = [
       "zip": {
         "url": "files/practice/popov/Попов Андрей.zip",
         "bytes": 1560144
+      },
+      "pptx": {
+        "url": "files/practice/popov/Попов А. С.pptx",
+        "bytes": 754972
       }
     },
     "updated": "2026-12-23T16:58+03:00"

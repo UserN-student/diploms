@@ -14,3 +14,10 @@ main{max-width:1120px;margin:auto;padding:43px 28px 56px}.intro{display:flex;jus
 .switch a:hover{color:var(--accent)}
 .switch a[aria-current]{background:var(--accent);color:var(--bg)}
 @media(max-width:560px){.switch{display:flex}.switch a{flex:auto;font-size:13px;padding:9px 8px}}
+
+.download.pptx svg{color:#f3aa78}
+@media(max-width:980px){
+  .student:has(.pptx){grid-template-columns:1fr}
+  .downloads:has(.pptx){display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+  .downloads:has(.pptx) .download{justify-content:center}
+}

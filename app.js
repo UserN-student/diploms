@@ -54,7 +54,10 @@ function render(query='') {
     identity.append(monogram, content);
     const actions = document.createElement('div');
     actions.className = 'downloads';
-    actions.append(download(student.files.docx, 'Word', 'docx', student.name), download(student.files.pdf, 'PDF', 'pdf', student.name), download(student.files.zip, 'Скачать оба', 'bundle', student.name));
+    actions.append(download(student.files.docx, 'Word', 'docx', student.name), download(student.files.pdf, 'PDF', 'pdf', student.name), download(student.files.zip, student.files.pptx ? 'Word + PDF' : 'Скачать оба', 'bundle', student.name));
+    if (student.files.pptx) {
+      actions.append(download(student.files.pptx, 'Презентация', 'pptx', student.name));
+    }
     row.append(identity, actions);
     list.append(row);
   }
@@ -93,11 +96,12 @@ function selectSection() {
     else link.removeAttribute('aria-current');
   }
   document.querySelector('.nav-main').href = hash;
+  document.querySelector('.nav-main').textContent = active ? 'Практика' : 'Дипломы';
   document.querySelector('footer a').href = hash;
-  document.querySelector('.eyebrow').textContent = active ? '4 КУРС / 21–27 ДЕКАБРЯ 2026' : '4 КУРС / УЧЕБНАЯ ПРАКТИКА';
-  document.querySelector('h1').textContent = active ? 'Производственная практика' : 'Отчёты студентов';
-  description.textContent = active ? 'ООО «МедСофт» · В каждом комплекте отчёт, дневник, аттестационный лист и отзыв.' : original;
-  document.querySelector('footer span').textContent = active ? 'Производственная практика · 4 курс' : 'Учебная практика · 4 курс';
+  document.querySelector('.eyebrow').textContent = active ? '4 КУРС / 21–27 ДЕКАБРЯ 2026' : '4 КУРС';
+  document.querySelector('h1').textContent = active ? 'Производственная практика' : 'Дипломы';
+  description.textContent = active ? 'ООО «МедСофт» · В каждом комплекте отчёт, дневник, аттестационный лист и отзыв. Презентации для защиты обеих практик доступны отдельно в формате PPTX.' : original;
+  document.querySelector('footer span').textContent = active ? 'Производственная практика · 4 курс' : 'Дипломы · 4 курс';
   document.getElementById('total').textContent = students.length;
   document.getElementById('guides').hidden = active;
   document.querySelector('nav a[href="#guides"]').hidden = active;
